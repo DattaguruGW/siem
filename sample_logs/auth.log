@@ -1,0 +1,19 @@
+Jan  1 10:00:00 ubuntu sshd[10000]: Failed password for invalid user admin from 192.168.1.10 port 54321 ssh2
+Jan  1 10:00:05 ubuntu sshd[10001]: Failed password for invalid user admin from 192.168.1.10 port 54321 ssh2
+Jan  1 10:00:10 ubuntu sshd[10002]: Failed password for invalid user admin from 192.168.1.10 port 54321 ssh2
+Jan  1 10:00:15 ubuntu sshd[10003]: Failed password for invalid user admin from 192.168.1.10 port 54321 ssh2
+Jan  1 10:00:20 ubuntu sshd[10004]: Failed password for invalid user admin from 192.168.1.10 port 54321 ssh2
+Jan  1 10:00:25 ubuntu sshd[10005]: Failed password for invalid user admin from 192.168.1.10 port 54321 ssh2
+Jan  1 10:01:00 ubuntu sshd[10006]: Accepted password for alice from 192.168.1.10 port 54321 ssh2
+Jan  1 10:05:00 ubuntu sshd[10007]: Failed password for invalid user root from 10.0.0.5 port 50000 ssh2
+Jan  1 10:05:10 ubuntu sshd[10008]: Failed password for invalid user root from 10.0.0.5 port 50000 ssh2
+Jan  1 10:05:20 ubuntu sshd[10009]: Failed password for invalid user root from 10.0.0.5 port 50000 ssh2
+Jan  1 10:06:00 ubuntu sshd[10010]: Accepted password for bob from 10.0.0.5 port 50000 ssh2
+Jan  1 10:10:00 ubuntu sudo:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/bash
+Jan  1 10:15:00 ubuntu sshd[10011]: Failed password for invalid user guest from 203.0.113.1 port 60000 ssh2
+Jan  1 10:15:10 ubuntu sshd[10012]: Failed password for invalid user guest from 203.0.113.1 port 60000 ssh2
+Jan  1 10:15:20 ubuntu sshd[10013]: Failed password for invalid user guest from 203.0.113.1 port 60000 ssh2
+Jan  1 10:15:30 ubuntu sshd[10014]: Failed password for invalid user guest from 203.0.113.1 port 60000 ssh2
+Jan  1 10:15:40 ubuntu sshd[10015]: Failed password for invalid user guest from 203.0.113.1 port 60000 ssh2
+Jan  1 10:15:50 ubuntu sshd[10016]: Failed password for invalid user guest from 203.0.113.1 port 60000 ssh2
+Jan  1 10:16:30 ubuntu sshd[10017]: Accepted password for guest from 203.0.113.1 port 60000 ssh2

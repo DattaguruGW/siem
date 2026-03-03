@@ -1,0 +1,13 @@
+{
+  "total_events": 19,
+  "failed_logins": 15,
+  "suspicious_ips": {
+    "192.168.1.10": 2,
+    "10.0.0.5": 1,
+    "203.0.113.1": 2
+  },
+  "alert_severity_counts": {
+    "High": 2,
+    "Medium": 3
+  }
+}
